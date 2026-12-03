@@ -7,4 +7,4 @@
 :align: left
 ```
 \
-Je suis étudiant(e) en bachelor en **[nom du programme]** à l'**UNIL**, avec un intérêt particulier pour **[domaine principal / spécialisation]**.
+Je suis étudiant en Bachelor de géographie, environnement et société à l'Université de Lausanne (UNIL). Je m'intéresse particulièrement à la géographie urbaine, à l'aménagement du territoire et aux enjeux de développement territorial
